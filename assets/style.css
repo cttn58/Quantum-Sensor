@@ -1,0 +1,12 @@
+.image-frame{position:relative;display:inline-block;width:800px;max-width:100%;margin:0;padding:0}
+.image-frame>.image-main{display:block;width:800px;max-width:100%;height:auto;margin:0;padding:0}
+.image-frame>figcaption{width:100%;margin:0;padding:0}
+.image-mark{position:absolute;top:12px;right:12px;z-index:10}
+.image-mark-icon{display:block;width:32px;height:32px;object-fit:contain}
+.image-mark>summary{display:flex;align-items:center;justify-content:center;width:46px;height:46px;padding:5px;box-sizing:border-box;background:#fff;border:1px solid #ccc;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:pointer;list-style:none}
+.image-mark>summary::-webkit-details-marker{display:none}
+.image-mark>summary::marker{content:""}
+.image-info{position:absolute;top:calc(100% + 8px);right:0;width:330px;max-width:calc(100vw - 40px);padding:15px;box-sizing:border-box;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;box-shadow:0 4px 15px rgba(0,0,0,.2);font-size:14px;line-height:1.6;text-align:left;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.image-mark:hover .image-info,.image-mark:focus-within .image-info,.image-mark[open] .image-info{visibility:visible;opacity:1;pointer-events:auto}
+.image-info p{margin:0 0 8px}
+.image-info a{color:#0056b3}
